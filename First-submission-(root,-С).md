@@ -1,6 +1,8 @@
-There are С++ scripts to train TMVA in folder **baseline_c**.
+## Prerequistes
 
-__NOTE__: this code heavily relies on ROOT - library, frequently used by scientists in high energy physics.
+* [ROOT](http://root.ch)
+
+There are ROOT/С++ scripts to train TMVA in folder **baseline_c**.
 
 * convert.c - converts csv file to root file
 * tmva.c - trains simple gradient boosting, predicts test sample and creates **baseline_c.csv** submission file
