@@ -1,6 +1,6 @@
 ## Prerequistes
 
-* [ROOT](http://root.ch)
+* [ROOT](http://root.cern.ch)
 
 There are ROOT/С++ scripts to train TMVA in folder **baseline_c**.
 
